@@ -13,3 +13,7 @@ parts:
       - file: parts/part_large_language_models/index
         sections:
           - file: parts/part_large_language_models/chapter_natural_language_to_tokens/index
+            sections:
+              - file: parts/part_large_language_models/chapter_natural_language_to_tokens/001_why_llms_need_tokens
+              - file: parts/part_large_language_models/chapter_natural_language_to_tokens/002_word2vec_from_one_hot_to_embeddings
+              - file: parts/part_large_language_models/chapter_natural_language_to_tokens/003_what_is_bpe

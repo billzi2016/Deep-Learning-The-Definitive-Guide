@@ -35,6 +35,7 @@ jobs:
 
       - name: Prepare Pages artifact
         run: |
+          test -d book/zh/_build/html
           mkdir -p public/zh
           cp -R book/zh/_build/html/. public/zh/
           cat > public/index.html <<'HTML'

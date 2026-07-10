@@ -1,0 +1,11 @@
+# ==============================
+# Jupyter Book build artifacts
+# ==============================
+_build/
+book/**/_build/
+.jupyter_cache/
+
+# ==============================
+# Jupyter Notebook local files
+# ==============================
+.ipynb_checkpoints/
