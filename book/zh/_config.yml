@@ -1,0 +1,22 @@
+title: Deep-Learning-The-Definitive-Guide
+author: bizi
+copyright: "2026"
+logo: ""
+
+execute:
+  execute_notebooks: "off"
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+
+repository:
+  url: https://github.com/bizi/Deep-Learning-The-Definitive-Guide
+  branch: main
+  path_to_book: book/zh

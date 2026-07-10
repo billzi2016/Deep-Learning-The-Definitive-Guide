@@ -1,0 +1,15 @@
+format: jb-book
+root: index
+parts:
+  - caption: Foundation
+    chapters:
+      - file: parts/part_foundation/index
+        sections:
+          - file: parts/part_foundation/chapter_basic_math/index
+          - file: parts/part_foundation/chapter_pytorch/index
+          - file: parts/part_foundation/chapter_hardware/index
+  - caption: Large Language Models
+    chapters:
+      - file: parts/part_large_language_models/index
+        sections:
+          - file: parts/part_large_language_models/chapter_natural_language_to_tokens/index
